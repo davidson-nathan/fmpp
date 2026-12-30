@@ -47,7 +47,7 @@ Prebuilt releases target Linux x86_64.
 Install the latest prebuilt binary for Linux x86_64 with the repository installer:
 
 ```bash
-curl -fsSL https://raw.githubusercontent.com/nathansandev/fmpp/main/install.sh \
+curl -fsSL https://raw.githubusercontent.com/davidson-nathan/fmpp/main/install.sh \
   | bash -s -- install --user
 ```
 
@@ -56,7 +56,7 @@ Use `--system` for a system-wide installation. It creates a config if one does n
 Build and install from a checkout:
 
 ```bash
-git clone --recurse-submodules https://github.com/nathansandev/fmpp.git
+git clone --recurse-submodules https://github.com/davidson-nathan/fmpp.git
 cd fmpp
 ./install.sh --build install --user
 ```

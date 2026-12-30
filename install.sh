@@ -14,7 +14,7 @@
 #   ./install.sh uninstall --system      # Uninstall system-wide
 
 # Variables for GitHub repo
-OWNER="nathansandev"
+OWNER="davidson-nathan"
 REPO="fmpp"
 RELEASES_API="https://api.github.com/repos/$OWNER/$REPO/releases/latest"
 DOWNLOAD_BASE="https://github.com/$OWNER/$REPO/releases/latest/download"

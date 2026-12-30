@@ -9,7 +9,7 @@ See the [architecture guide](architecture.md) for implementation details and the
 Clone with the Catch2 submodule, then configure and build:
 
 ```bash
-git clone --recurse-submodules https://github.com/nathansandev/fmpp.git
+git clone --recurse-submodules https://github.com/davidson-nathan/fmpp.git
 cd fmpp
 cmake -S . -B build -DCMAKE_BUILD_TYPE=Release
 cmake --build build
